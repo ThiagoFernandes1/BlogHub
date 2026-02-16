@@ -216,14 +216,3 @@ curl -X POST http://localhost:5000/api/articles \
 
 MIT License - Thiago
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to submit issues and pull requests.
-
-## 📧 Support
-
-For issues and questions, please open an issue on GitHub.
-
----
-
-**Happy blogging!** 📝✨
